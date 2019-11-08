@@ -38,7 +38,7 @@ PptxGenJS now exposes properties using ES5 JavaScript getters/setters.
 | `pptx.setSubject('Report')`        | `pptx.subject = 'Report'`        |
 | `pptx.setTitle('My Presentation')` | `pptx.title = 'My Presentation'` |
 | `pptx.setRTL(true)`                | `pptx.rtlMode = true`            |
-| `pptx.setLayout('LAYOUT_NAME')`    | `pptx.layout = 'LAYOUT_4x3'`     |
+| `pptx.setLayout('LAYOUT_4x3')`     | `pptx.layout = 'LAYOUT_4x3'`     |
 
 ## Integration
 
