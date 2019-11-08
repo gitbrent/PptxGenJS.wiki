@@ -4,6 +4,6 @@
 
 * [API Documentation](https://gitbrent.github.io/PptxGenJS/docs/usage-pres-create.html)
 
-## Available Guides
+## PptxGenJS Guides
 
 * [Version 3.0 Migration Guide](https://github.com/gitbrent/PptxGenJS/wiki/Version-3.0-Migration-Guide)
