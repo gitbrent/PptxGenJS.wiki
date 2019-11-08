@@ -10,12 +10,21 @@ Your old code will not run without updates.
 
 ### Saving
 
-The `save()` method has been removed.
+The `save()` method has been removed.  
 
-New save/export methods:
-* `write()`
-* `writeFile()`
-* `stream()`
+Use one of these new methods instead - all of them return a Promise.
+
+| Save Methods    | Description                      |
+|-----------------|----------------------------------|
+|`writeFile(name)`| browser-based apps: downloads file. node apps: uses `fs` to write to the local file system |
+|`write(type)`    | returns the presentation in selected type (arraybuffer, blob, base64, and more) |
+|`stream()`       | returns the presentation as a stream |
+
+### Creating
+
+| Old Method | New Method | Notes |
+|------------|------------|-------|
+|old method|new method|yeah|
 
 ## API Documents
 
