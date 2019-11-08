@@ -3,7 +3,7 @@
 ## Important Notes
 
 * **There are major breaking changes in Version 3.0**
-* Your existing code will not function without updates to your code
+* Your existing applications will not function without updates to your code
 
 ## Code Updates
 
