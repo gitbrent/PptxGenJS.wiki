@@ -3,7 +3,7 @@
 ## Important Notes
 
 * **There are major breaking changes in Version 3.0**
-* Your existing applications will not function without updates to your code
+* Existing applications will not function unless you update your code!
 
 ## Code Updates
 
@@ -30,8 +30,8 @@ Use one of these new methods instead - all of them return a Promise.
 
 PptxGenJS now exposes properties using ES5 JavaScript getters/setters.
 
-| Old Method Name       | New Method Name   |
-|-----------------------|-------------------|
+| Old Method Name                    | New Method Name                  |
+|------------------------------------|----------------------------------|
 | `pptx.setAuthor('Brent Ely')`      | `pptx.author = 'Brent Ely'`      |
 | `pptx.setCompany('STAR Labs')`     | `pptx.company = 'STAR Labs'`     |
 | `pptx.setRevision('15')`           | `pptx.revision = '15'`           |
@@ -39,6 +39,20 @@ PptxGenJS now exposes properties using ES5 JavaScript getters/setters.
 | `pptx.setTitle('My Presentation')` | `pptx.title = 'My Presentation'` |
 | `pptx.setRTL(true)`                | `pptx.rtlMode = true`            |
 | `pptx.setLayout('LAYOUT_4x3')`     | `pptx.layout = 'LAYOUT_4x3'`     |
+
+### Options
+
+#### Text
+| Old Option                | New Option                |
+|---------------------------|---------------------------|
+| `{align: 'middle'}`       | `{align: 'center'}`       |
+
+#### Shapes
+| Old Option                | New Option                |
+|---------------------------|---------------------------|
+| `{border: 'none'}`        | `{border: {type:'none'}}` |
+| `{shadow: 'none'}`        | `{shadow: {type:'none'}}` |
+
 
 ## Integration
 
