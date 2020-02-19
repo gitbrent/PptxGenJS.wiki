@@ -83,4 +83,3 @@ Completely updated integration for Angular, Electron, React, etc.
 ## API Documents
 
 * [Version 2.x Docs](https://gitbrent.github.io/PptxGenJS/docs/installation.html)
-* _[WIP] updated API docs are underway (20191105)_
