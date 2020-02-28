@@ -52,9 +52,9 @@ pptx.layout = 'A3';
 ```
 
 ### Slide Properties
-| Old Option   | New Option   | Example                 |
-|--------------|--------------|-------------------------|
-| `back`       | `bkgd`       | `slide.bkgd = 'F1F1F1'` |
+| Old Name   | New Name   | Example                 |
+|------------|------------|-------------------------|
+| `back`     | `bkgd`     | `slide.bkgd = 'F1F1F1'` |
 
 
 ### Options
