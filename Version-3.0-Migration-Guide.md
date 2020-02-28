@@ -40,7 +40,7 @@ PptxGenJS now exposes properties using ES5 JavaScript getters/setters.
 | `pptx.setRTL(true)`                | `pptx.rtlMode = true`            |
 | `pptx.setLayout('LAYOUT_4x3')`     | `pptx.layout = 'LAYOUT_4x3'`     |
 
-### Layouts
+### Presentation Layouts
 Create custom sized layouts (e.g.: A3)
 ```javascript
 pptx.defineLayout({ name:'A3', width:16.5, height:11.7 });
@@ -50,6 +50,12 @@ Using custom layouts
 ```javascript
 pptx.layout = 'A3';
 ```
+
+### Slide Properties
+| Old Option   | New Option   | Example                 |
+|--------------|--------------|-------------------------|
+| `back`       | `bkgd`       | `slide.bkgd = 'F1F1F1'` |
+
 
 ### Options
 
