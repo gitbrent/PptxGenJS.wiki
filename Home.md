@@ -2,7 +2,7 @@
 
 ## Examples & API Documentation
 
-* [API Documentation](https://gitbrent.github.io/PptxGenJS/docs/usage-pres-create.html)
+* [API Documentation](https://gitbrent.github.io/PptxGenJS/docs/usage-pres-create/)
 * [Unimplemented Features](https://github.com/gitbrent/PptxGenJS/wiki/Unimplemented-Features)
 
 ## PptxGenJS Guides
