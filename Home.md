@@ -2,10 +2,11 @@
 
 ## Examples & API Documentation
 
-* [PptxGenJS Demos](https://gitbrent.github.io/PptxGenJS/demos/)
 * [API Documentation](https://gitbrent.github.io/PptxGenJS/docs/usage-pres-create/)
-* [Unimplemented Features](https://github.com/gitbrent/PptxGenJS/wiki/Unimplemented-Features)
+* [PptxGenJS Demos](https://gitbrent.github.io/PptxGenJS/demos/)
+* [JSFiddle Sandbox](https://jsfiddle.net/gitbrent/L1uctxm0/)
 
 ## PptxGenJS Guides
 
+* [Unimplemented Features](https://github.com/gitbrent/PptxGenJS/wiki/Unimplemented-Features)
 * [Version 3.0 Migration Guide](https://github.com/gitbrent/PptxGenJS/wiki/Version-3.0-Migration-Guide)
